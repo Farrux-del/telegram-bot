@@ -16,7 +16,6 @@ users = {}
 
 @dp.message(CommandStart())
 async def start(message: Message):
-
     keyboard = InlineKeyboardMarkup(
         inline_keyboard=[
             [
